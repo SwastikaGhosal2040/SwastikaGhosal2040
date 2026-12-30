@@ -79,7 +79,6 @@
   </tr>
   <tr>
     <td width="50%" valign="top"><b><a href="https://coursera.org/verify/RXYN7KS7G81M">Introduction to Cybersecurity Careers</a></b><br/><sub>IBM, Coursera · 2026</sub></td>
-    <td width="50%" valign="top"><b>English Language for Competitive Exams</b><br/><sub>NPTEL, 12-week course · 81% · 2026</sub></td>
   </tr>
 </table>
 
