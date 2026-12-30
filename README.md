@@ -62,8 +62,8 @@
 ### GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SwastikaGhosal2040&theme=dark&hide_border=false" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SwastikaGhosal2040&theme=dark&hide_border=false&layout=compact" alt="Most used languages"/>
+  <img src="assets/github-stats.svg" alt="GitHub stats"/>
+  <img src="assets/top-languages.svg" alt="Most used languages"/>
 </p>
 
 ### Certificates
