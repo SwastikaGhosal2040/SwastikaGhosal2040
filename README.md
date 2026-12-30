@@ -68,19 +68,13 @@
 
 ### Certificates
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><b><a href="https://coursera.org/verify/YSA6NAASHJCD">Information Theory</a></b><br/><sub>The Chinese University of Hong Kong, Coursera · 2026</sub></td>
-    <td width="50%" valign="top"><b><a href="https://coursera.org/verify/E7REFSRWSHFV">Introduction to Networking and Cloud Computing</a></b><br/><sub>Microsoft, Coursera · 2026</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b><a href="https://coursera.org/verify/GCZMCUYYBGTR">Cybersecurity Threat Vectors and Mitigation</a></b><br/><sub>Microsoft, Coursera · 2026</sub></td>
-    <td width="50%" valign="top"><b><a href="https://coursera.org/verify/87LLQ102GEXX">Introduction to Computers and Operating Systems and Security</a></b><br/><sub>Microsoft, Coursera · 2026</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b><a href="https://coursera.org/verify/RXYN7KS7G81M">Introduction to Cybersecurity Careers</a></b><br/><sub>IBM, Coursera · 2026</sub></td>
-  </tr>
-</table>
+| Certificate | Issued by | Platform | Year |
+|---|---|---|---|
+| [Introduction to Networking and Cloud Computing](https://coursera.org/verify/E7REFSRWSHFV) | Microsoft | Coursera | 2026 |
+| [Introduction to Computers and Operating Systems and Security](https://coursera.org/verify/87LLQ102GEXX) | Microsoft | Coursera | 2026 |
+| [Cybersecurity Threat Vectors and Mitigation](https://coursera.org/verify/GCZMCUYYBGTR) | Microsoft | Coursera | 2026 |
+| [Introduction to Cybersecurity Careers](https://coursera.org/verify/RXYN7KS7G81M) | IBM | Coursera | 2026 |
+| [Information Theory](https://coursera.org/verify/YSA6NAASHJCD) | The Chinese University of Hong Kong | Coursera | 2026 |
 
 ### Education
 
